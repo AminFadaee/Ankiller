@@ -1,0 +1,108 @@
+/* Edit this file to restyle every card of this type. Anki picks up changes on import. */
+
+.card {
+  font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.55;
+  color: #1d1d1f;
+  background: #fafafa;
+  padding: 24px;
+  text-align: left;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.night_mode .card {
+  background: #1a1a1a;
+  color: #e8e8e8;
+}
+
+.question {
+  font-weight: 500;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.answer { margin-top: 16px; }
+.answer > :first-child { margin-top: 0; }
+.answer > :last-child { margin-bottom: 0; }
+
+.image { margin: 16px 0; }
+.image img { max-width: 100%; border-radius: 8px; }
+
+.topic-label {
+  margin-top: 24px;
+  font-size: 11px;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+hr#answer {
+  border: 0;
+  border-top: 1px solid #d2d2d7;
+  margin: 20px 0;
+}
+.night_mode hr#answer { border-top-color: #3a3a3c; }
+
+/* Inline code & code blocks */
+code {
+  background: #f0f0f0;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.9em;
+}
+.night_mode code { background: #2c2c2e; }
+
+pre {
+  background: #f0f0f0;
+  padding: 12px 14px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 0.9em;
+  line-height: 1.45;
+}
+.night_mode pre { background: #2c2c2e; }
+pre code { background: none; padding: 0; }
+
+/* Tables */
+table {
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 0.95em;
+}
+th, td {
+  border: 1px solid #d2d2d7;
+  padding: 6px 12px;
+  text-align: left;
+}
+th { background: #f0f0f0; font-weight: 600; }
+.night_mode th, .night_mode td { border-color: #3a3a3c; }
+.night_mode th { background: #2c2c2e; }
+
+/* Lists */
+ul, ol { padding-left: 24px; margin: 8px 0; }
+li { margin: 4px 0; }
+
+/* Blockquotes */
+blockquote {
+  margin: 12px 0;
+  padding-left: 16px;
+  border-left: 3px solid #d2d2d7;
+  color: #555;
+}
+.night_mode blockquote {
+  border-left-color: #3a3a3c;
+  color: #aaa;
+}
+
+strong { font-weight: 600; }
+em { font-style: italic; }
+
+/* Cloze deletion highlight (shown on the back, blanked on the front) */
+.cloze {
+  font-weight: 600;
+  color: #0071e3;
+}
+.night_mode .cloze { color: #5ac8fa; }
